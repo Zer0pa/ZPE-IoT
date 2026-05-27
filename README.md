@@ -74,7 +74,7 @@ python validation/benchmarks/export_public_benchmarks.py
 <table width="100%">
 <tr>
 <td width="50%" valign="top">
-<div><b>03 · VALUE</b></div>
+<div><b>03 · VALUE OF MARKET</b></div>
       <div>$426.2<span>B</span></div>
       <div>The 2030 sensor market; deterministic telemetry encoding is a quieter infrastructure layer beneath it.</div>
 </td>
