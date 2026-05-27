@@ -24,27 +24,38 @@ python validation/benchmarks/export_public_benchmarks.py
 
 <table width="100%">
 <tr>
-<td colspan="12" width="100.0%" valign="top">
+<td width="100%" valign="top">
 <div><span><b>00 · ZPE-IoT</b> · TELEMETRY CODEC</span> <span>PUBLIC REPO · STALE PYPI</span></div>
       <h1>Reading the shape <span>of telemetry.</span></h1>
       <p>A codec that reads the shape of sensor streams · <em>zpe-iot</em> 0.1.1 · PyPI · github.com/Zer0pa/ZPE-IoT</p>
       <p>An accelerometer on a robot arm traces a smooth curve. A GPS tag follows a path. A pressure sensor rises and falls on a schedule. General compressors don't see any of that &mdash; they treat sensor data as bytes. ZPE-IoT reads the shape underneath: 6.83&times; mean compression across ten real sensor datasets, ten wins out of ten against zstd's 2.87&times;. DS-12 stays on the page too &mdash; zstd 5957&times; to our 120&times; &mdash; disclosed and named.</p>
 </td>
 </tr>
+</table>
+
+<table width="100%">
 <tr>
-<td colspan="12" width="100.0%" align="center" valign="top">
+<td width="100%" valign="top">
 <figure>
         <div><img src="docs/assets/product-page-mechanics.gif" alt="ZPE-IoT approved scientific square mechanics diagram showing bounded-lossy sensor delta codec mechanics."></div>
         <figcaption><b>Scope:</b> real sensor datasets DS-01..DS-10. DS-12 comparator loss stays visible; this is a codec, not an IoT platform.</figcaption>
       </figure>
 </td>
 </tr>
+</table>
+
+<table width="100%">
 <tr>
-<td colspan="4" width="33.33%" valign="top">
+<td width="100%" valign="top">
 <div><b>01 · THE GAP</b> <span>BYTES, NOT SIGNALS</span></div>
       <h2>Sensor streams carry a shape. General-purpose codecs see only bytes &mdash; they don't read it.</h2>
 </td>
-<td colspan="8" width="66.67%" valign="top">
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+<td width="100%" valign="top">
 <div><b>02 · MARKETS</b> <span>ADJACENT FORECASTS</span></div>
       <div>
         <div>
@@ -58,29 +69,38 @@ python validation/benchmarks/export_public_benchmarks.py
       <div>Adjacent forecasts; ZPE-IoT is the encoding layer beneath sensor scale, not an IoT platform claim.</div>
 </td>
 </tr>
+</table>
+
+<table width="100%">
 <tr>
-<td colspan="6" width="50.0%" valign="top">
+<td width="50%" valign="top">
 <div><b>03 · VALUE</b></div>
       <div>$426.2<span>B</span></div>
       <div>The 2030 sensor market; deterministic telemetry encoding is a quieter infrastructure layer beneath it.</div>
 </td>
-<td colspan="6" width="50.0%" valign="top">
+<td width="50%" valign="top">
 <div><b>04 · INSIGHT</b></div>
       <h2>Sensor data has a shape. <span>A codec can read it.</span></h2>
 </td>
 </tr>
+</table>
+
+<table width="100%">
 <tr>
-<td colspan="6" width="50.0%" valign="top">
+<td width="50%" valign="top">
 <div><b>05.1 · CURRENT TECH</b> <span>BYTES, NOT SIGNALS</span></div>
         <p>Sensor telemetry moves through MQTT, Kafka, or SparkplugB and gets squeezed by zstd or gzip on the way. Lossless baselines see bytes &mdash; not the smooth curve of an accelerometer, the arc of a GPS path, or the rhythm of pressure.</p>
 </td>
-<td colspan="6" width="50.0%" valign="top">
+<td width="50%" valign="top">
 <div><b>05.2 · OUR TECH</b> <span>READ THE SHAPE</span></div>
         <p>ZPE-IoT reads the signal type &mdash; accelerometer, GPS, pressure, voltage &mdash; and encodes around its shape. The codec is bounded-lossy: it keeps what matters in a smooth trajectory and discards the rest. <strong>6.83&times;</strong> mean compression across ten real sensor datasets. Ten wins out of ten against zstd's <strong>2.87&times;</strong> baseline.</p>
 </td>
 </tr>
+</table>
+
+<table width="100%">
 <tr>
-<td colspan="12" width="100.0%" valign="top">
+<td width="100%" valign="top">
 <div><b>05.3 · BENCHMARKS</b> <span>REAL SENSOR DATA</span></div>
       <div>
         <div>
@@ -98,14 +118,15 @@ python validation/benchmarks/export_public_benchmarks.py
       <div><b>Bars:</b> ZPE wins DS-04 and DS-07; DS-12 competitor win disclosed beside them.</div>
 </td>
 </tr>
+</table>
+
+<table width="100%">
 <tr>
-<td colspan="12" width="100.0%" valign="top">
+<td width="34%" valign="top">
 <div><b>06 · MEASUREMENT</b> <span>WIN SURFACE + DS-12</span></div>
       <h2>Ten datasets carry the wins. <span>DS-12 sits beside them.</span></h2>
 </td>
-</tr>
-<tr>
-<td colspan="12" width="100.0%" valign="top">
+<td width="66%" valign="top">
 <div><b>06.1 · COMPARATIVE PERFORMANCE · SENSOR TELEMETRY</b></div>
       <div>
         <div>
@@ -118,92 +139,155 @@ python validation/benchmarks/export_public_benchmarks.py
       <div>Bounded-lossy <em>ZPE-IoT</em> against lossless baselines on accelerometer, GPS, pressure, and voltage telemetry &mdash; DS-01..DS-10. DS-12 competitor win disclosed alongside on an independent scale. DT-01..DT-27 determinism verified. Source: <em>proofs/benchmark/</em>.</div>
 </td>
 </tr>
+</table>
+
+<table width="100%">
 <tr>
-<td colspan="12" width="100.0%" valign="top">
+<td width="100%" valign="top">
 <div><b>07 · KEY METRICS</b> <span>MEASURED RESULTS</span></div>
 </td>
 </tr>
+</table>
+
+<table width="100%">
 <tr>
-<td width="20%" valign="top">
+<td width="100%" valign="top">
 <div><b>07.1 · E1 WINS</b></div>
       <div>10 / 10</div>
       <div>DS-01..DS-10 · <b>ten real sensor datasets</b></div>
 </td>
-<td width="20%" valign="top">
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+<td width="100%" valign="top">
 <div><b>07.2 · MEAN CR</b></div>
       <div>6.83<span>&times;</span></div>
       <div>vs zstd <b>2.87&times;</b> · DS-01..DS-10 mean</div>
 </td>
-<td width="20%" valign="top">
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+<td width="100%" valign="top">
 <div><b>07.3 · STRICT DT</b></div>
       <div>27 / 27</div>
       <div>DT-01..DT-27 · <strong>27 strict tests pass</strong></div>
 </td>
-<td width="20%" valign="top">
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+<td width="100%" valign="top">
 <div><b>07.4 · DS-12 BOUNDARY</b></div>
       <div>disclosed</div>
       <div>zstd <b>5957&times;</b> · ZPE 120&times; · competitor win</div>
 </td>
-<td width="20%" valign="top">
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+<td width="100%" valign="top">
 <div><b>07.5 · RELEASE</b></div>
       <div>v0.1.1</div>
       <div>PyPI <b>0.1.1</b> · stale pending release</div>
 </td>
 </tr>
+</table>
+
+<table width="100%">
 <tr>
-<td colspan="4" width="33.33%" valign="top">
+<td width="100%" valign="top">
 <div><b>08 · DETERMINISM</b> <span>WHAT THE CODEC COMMITS</span></div>
       <h2>The codec commits what it can read. <span>DS-12 proves the limit.</span></h2>
 </td>
-<td colspan="5" width="41.67%" valign="top">
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+<td width="66%" valign="top">
 <div><b>08.1 · WHAT DETERMINISTIC MEANS</b> <span>CODEC SURFACE ONLY</span></div>
       <p>ZPE-IoT commits deterministic encode/decode tests for the codec surface &mdash; not broker transport or downstream IoT-stack behaviour. DT-03 verifies 10,000-seed determinism, DT-11 verifies cross-platform parity, and DT-09 holds 0.031&nbsp;ms native encode latency.</p>
       <p>DS-12 is a different question. On that dataset a competitor codec reads the shape better: zstd reaches 5957&times; and ZPE-IoT reaches 120&times;. The win surface stays DS-01..DS-10, with DS-12 disclosed outside it on every page that reports the numbers.</p>
 </td>
-<td colspan="3" width="25.0%" valign="top">
+<td width="34%" valign="top">
 <div><b>08.2 · HONEST BLOCKER</b></div>
       <span>Honest Blocker &middot;</span>
       <p><strong>DS-12 is a transparent competitor win &mdash; zstd 5957.82&times; against ZPE-IoT 120.47&times;.</strong> DS-11 is blocked. PyPI 0.1.1 sits stale pending the next release. No production MQTT, Kafka, or SparkplugB bridge is claimed yet &mdash; only the codec itself ships.</p>
 </td>
 </tr>
+</table>
+
+<table width="100%">
 <tr>
-<td colspan="6" width="50.0%" valign="top">
+<td width="33%" valign="top">
 <div><b>09</b> </div>
       <h2>WHEN TELEMETRY KEEPS ITS <span>SHAPE.</span></h2>
 </td>
-<td colspan="6" width="50.0%" valign="top">
+<td width="67%" valign="top">
 <div><b>09.1 · THE AMBITION</b></div>
       <p>The ambition is sensor transport that understands what it carries. An engineer running a fleet of accelerometers, GPS tags, and pressure cells should get encoding that reads the stream rather than guessing at the bytes. DS-11, a production broker bridge, and a clean release stand between today and that fleet.</p>
 </td>
 </tr>
+</table>
+
+<table width="100%">
 <tr>
-<td colspan="6" width="50.0%" valign="top">
+<td width="33%" valign="top">
 <div><b>09.2 · WHAT WORKS NOW</b></div>
         <h2>Working today: 6.83&times; mean compression across ten real sensor datasets, with 27 of 27 determinism tests passing.</h2>
 </td>
-<td colspan="6" width="50.0%" valign="top">
+<td width="67%" valign="top">
 <div><b>09.3 · WHAT'S STILL OPEN</b></div>
         <h2>Still open: DS-11 blocked, no production broker bridge, PyPI 0.1.1 stale, DS-12 competitor gap named.</h2>
 </td>
 </tr>
+</table>
+
+<table width="100%">
 <tr>
-<td width="20%" valign="top">
+<td width="100%" valign="top">
 <div><b>09.4</b> &middot; SENSOR HISTORY · NEAR-TERM (12–24 MO)</div>
       <div>Factories keep the whole stream</div><div>A plant manager who used to downsample vibration and pressure traces for storage can now retain the full record. When a bearing fails, the engineer asking what this machine sounded like a month ago gets an actual answer, not a coarse summary.</div>
 </td>
-<td width="20%" valign="top">
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+<td width="100%" valign="top">
 <div><b>09.5</b> &middot; FLEET ECONOMICS · NEAR-TERM (12–24 MO)</div>
       <div>Bandwidth bills shrink with the fleet</div><div>A connected-device team running thousands of cellular sensors pays for every byte over the radio. Reading the shape instead of the bytes turns a 2.87&times; compression budget into a 6.83&times; one, so the line item that funds the next product hardware refresh actually moves.</div>
 </td>
-<td width="20%" valign="top">
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+<td width="100%" valign="top">
 <div><b>09.6</b> &middot; CODEC ROUTING · MID-TERM (24–48 MO)</div>
       <div>Telemetry platforms pick by signal</div><div>An IoT platform team can route smooth-trajectory streams through this codec and keep zstd for the regular byte patterns it handles best. DS-12 stays named in the routing table, so the choice is transparent to anyone procuring the platform.</div>
 </td>
-<td width="20%" valign="top">
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+<td width="100%" valign="top">
 <div><b>09.7</b> &middot; INDUSTRIAL ARCHIVE · MID-TERM (24–48 MO)</div>
       <div>Telemetry archives become searchable</div><div>A reliability engineer comparing this year's compressor cycles to last year's stops grepping log files and starts asking the archive about shape directly. Pressure rises, route arcs, voltage steps and vibration drift turn into records other engineers can find.</div>
 </td>
-<td width="20%" valign="top">
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+<td width="100%" valign="top">
 <div><b>09.8</b> &middot; SHAPE-NATIVE EDGE · PARADIGM (48 MO+)</div>
       <div>The edge speaks in signals</div><div>When devices ship signal shape rather than anonymous bytes, the connected-product industry stops treating telemetry as raw exhaust. Engineers, regulators, and customers can ask which device produced which behaviour and get a deterministic answer back, not a guess pulled from logs.</div>
 </td>
