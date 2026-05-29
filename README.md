@@ -1,9 +1,6 @@
 # ZPE-IoT
 
-## Install / Developer Commands
-
-<!-- INSTALL-DX:START -->
-#### Package Install
+## Package Install
 
 Installable package: `python3.11 -m pip install zpe-iot`.
 Current release: `0.1.1` on [PyPI](https://pypi.org/project/zpe-iot/).
@@ -13,45 +10,7 @@ Source: [Zer0pa/ZPE-IoT](https://github.com/Zer0pa/ZPE-IoT/).
 python3.11 -m pip install zpe-iot
 ```
 
-Import smoke:
-
-```bash
-python3.11 - <<'PY'
-import importlib.metadata as md
-import zpe_iot
-
-print("zpe-iot", md.version("zpe-iot"))
-PY
-```
-
-
-CLI smoke:
-
-```bash
-zpe-iot --help
-```
-
-Install success only proves package acquisition/import. Product scope, stale PyPI state, platform limits, and blockers remain in the front-door sections below.
-- Version skew exists: root manifest is 0.1.1 while the Python package manifest still carries 0.1.0; align before publishing again.
-<!-- INSTALL-DX:END -->
-
-#### Quick Start
-
-**Install from source:**
-
-```bash
-git clone https://github.com/Zer0pa/ZPE-IoT zpe-iot
-cd zpe-iot
-python -m pip install -e './python[dev]'
-cargo test --manifest-path core/Cargo.toml --release
-python -m pytest python/tests -v
-```
-
-**Run the benchmark receipt sanity check:**
-
-```bash
-python validation/benchmarks/export_public_benchmarks.py
-```
+For full install, smoke, source, and developer commands, [click here](#install-developer-commands-detailed).
 
 ---
 
@@ -326,3 +285,62 @@ python validation/benchmarks/export_public_benchmarks.py
 </td>
 </tr>
 </table>
+
+---
+
+<a id="install-developer-commands-detailed"></a>
+
+## Install / Developer Commands Detailed
+
+<!-- INSTALL-DX:START -->
+#### Package Install
+
+Installable package: `python3.11 -m pip install zpe-iot`.
+Current release: `0.1.1` on [PyPI](https://pypi.org/project/zpe-iot/).
+Source: [Zer0pa/ZPE-IoT](https://github.com/Zer0pa/ZPE-IoT/).
+
+```bash
+python3.11 -m pip install zpe-iot
+```
+
+Import smoke:
+
+```bash
+python3.11 - <<'PY'
+import importlib.metadata as md
+import zpe_iot
+
+print("zpe-iot", md.version("zpe-iot"))
+PY
+```
+
+
+CLI smoke:
+
+```bash
+zpe-iot --help
+```
+
+Install success only proves package acquisition/import. Product scope, stale PyPI state, platform limits, and blockers remain in the front-door sections below.
+- Version skew exists: root manifest is 0.1.1 while the Python package manifest still carries 0.1.0; align before publishing again.
+<!-- INSTALL-DX:END -->
+
+#### Quick Start
+
+**Install from source:**
+
+```bash
+git clone https://github.com/Zer0pa/ZPE-IoT zpe-iot
+cd zpe-iot
+python -m pip install -e './python[dev]'
+cargo test --manifest-path core/Cargo.toml --release
+python -m pytest python/tests -v
+```
+
+**Run the benchmark receipt sanity check:**
+
+```bash
+python validation/benchmarks/export_public_benchmarks.py
+```
+
+---
