@@ -18,7 +18,7 @@ For full install, smoke, source, and developer commands, [click here](#install-d
 <tr>
 <td width="100%" valign="top">
 <div><span><b>00 · ZPE-IoT</b> · TELEMETRY CODEC</span> <span>DEVELOPER-READY · STALE PYPI</span></div>
-      <h1>Reading the shape <span>of telemetry.</span></h1>
+      <h1>Reading the Shape of <span>Telemetry 17x Smaller</span></h1>
       <p>A codec that reads the shape of sensor streams · <em>zpe-iot</em> 0.1.1 · PyPI · github.com/Zer0pa/ZPE-IoT</p>
       <p>An accelerometer on a robot arm traces a smooth curve. A GPS tag follows a path. A pressure sensor rises and falls on a schedule. General compressors don't see any of that &mdash; they treat sensor data as bytes. ZPE-IoT reads the shape underneath: 6.83&times; mean compression across ten real sensor datasets, ten wins out of ten against zstd's 2.87&times;. DS-12 stays on the page too &mdash; zstd 5957&times; to our 120&times; &mdash; disclosed and named.</p>
 </td>
